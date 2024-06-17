@@ -7,7 +7,6 @@ My first idea was to just google what the algorithms are, then implement them an
 ![image](https://github.com/Martin-Iliev/Verlet-Integration-Collision-Detection/assets/89903727/34a5f478-dbe3-43f2-8f85-f37d07820e52)
 ![image](https://github.com/Martin-Iliev/Verlet-Integration-Collision-Detection/assets/89903727/91914289-d467-436a-86ca-54bb0ae2852f)
 
-
 I have no idea what any of this means^
 
 So I immediately did what any second rate programmer like me would do and googled the explanations instead which lead to this:
