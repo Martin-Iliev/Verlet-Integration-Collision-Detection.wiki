@@ -3,6 +3,7 @@
 ## Euler Vs Verlet
 
 My first idea was to just google what the algorithms are, then implement them and see which one is better, but I immediately had a problem:
+
 ![image](https://github.com/Martin-Iliev/Verlet-Integration-Collision-Detection/assets/89903727/34a5f478-dbe3-43f2-8f85-f37d07820e52)
 ![image](https://github.com/Martin-Iliev/Verlet-Integration-Collision-Detection/assets/89903727/91914289-d467-436a-86ca-54bb0ae2852f)
 
